@@ -2,7 +2,7 @@
 
 ## Адрес
 
-**https://boosty.to/greenfield-farm-suite**
+**https://boosty.to/jopababki03**
 
 Слаг проверен: свободен. Используется также в `FUNDING.yml` и на страницах Nexus/CurseForge.
 
