@@ -45,9 +45,22 @@ GreenField SnowRunner Minimap — аккуратная миникарта для
 
 Опубликован и закреплён: «GreenField SnowRunner Minimap — бесплатная офлайн-миникарта». В посте есть ссылка на Release, управление, указание о добровольной поддержке и явное указание, что подписка не открывает архив.
 
+## Скриншоты в постах
+
+К каждому посту прикреплено по два изображения:
+
+- SnowRunner — как выглядит карта в игре: полная карта уровня и приближение с маркером грузовика.
+  - `https://images.boosty.to/image/fbe89a8b-e009-4eb7-90cc-148104fbee4b`
+  - `https://images.boosty.to/image/4ef75c35-8737-43bd-bd66-776fc7bcb6ea`
+- Stardew Valley — как выглядят моды: панель Ledger в игре.
+  - `https://images.boosty.to/image/34cb3bd4-159c-4fd8-95b2-b900731f224e`
+  - `https://images.boosty.to/image/566961a3-0491-4580-9523-25ecd17a459d`
+
+Локальные оригиналы: `assets/screenshots/dashboard-*.png` в этом репозитории и `docs/publishing/assets/screenshots/in-game-ledger-*.png` в проекте Stardew.
+
 ## Верификация и выплаты
 
-На странице кабинета по-прежнему отображается `Account verification is required to accept payments on Boosty`. Для приёма платежей нужно пройти KYC на `https://boosty.to/app/settings/verification` (страна, документы) и подключить НПД в приложении «Мой налог». До этого подписки и донаты недоступны для оплаты.
+KYC пройден, баннер `Account verification is required to accept payments on Boosty` исчез. Осталось привязать способ вывода (карта РФ / СБП) и подключить НПД в приложении «Мой налог».
 
 Ставки НПД: 4% с физлиц, 6% с юрлиц и ИП. Налог считается со всей суммы платежа до комиссий Boosty. Чеки сохраняйте.
 
