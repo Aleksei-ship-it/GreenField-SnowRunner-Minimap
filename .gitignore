@@ -1,0 +1,13 @@
+build/
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.recipe
+*.aps
+.vs/
+__pycache__/
+*.pyc
+# Карты скачиваются на этапе сборки tools/fetch_maps.py и не хранятся в git.
+assets/SnowLoader/maps/
+dist/
