@@ -1,0 +1,41 @@
+GreenField SnowRunner Minimap — attribution and licensing notice
+=================================================================
+
+Original project code
+---------------------
+Copyright (c) 2026 Aleksei Osin (Aleksei-ship-it). Licensed under the MIT
+License in LICENSE, except for the components listed below.
+
+SnowMap-inspired memory scanner
+-------------------------------
+The approach for locating GameSession / TRUCK_CONTROL globals and their
+offsets was inspired by the public project:
+
+    https://github.com/ElAmine01/Minimap-For-SnowRunner-Source-Code
+
+That repository does not contain a LICENSE file. The scanner in this build was
+adapted for this host and is provided with attribution; no claim is made over
+the upstream author's rights. If the upstream author objects to this use, the
+scanner will be removed or replaced.
+
+Level maps
+----------
+The JPEG maps under assets/SnowLoader/maps were downloaded from the public
+MapRunner CDN (https://cdn2.maprunner.info/) at BUILD TIME by tools/fetch_maps.py,
+downscaled to 2048 px and bundled into the release. They remain the property of
+their respective rights holders. The game itself makes no network requests.
+Source page: https://3d.maprunner.info/
+
+Bundled third-party components
+------------------------------
+* MinHook — Copyright (C) 2009-2017 Tsuda Kageyu. BSD 2-Clause license.
+  See third_party/minhook/LICENSE.txt.
+* Dear ImGui — Copyright (c) 2014-2024 Omar Cornut. MIT license.
+  See third_party/imgui/LICENSE.txt.
+* nlohmann/json — MIT license. See third_party/nlohmann/json.hpp header.
+* miniz — public-domain / MIT-style license. See third_party/miniz/LICENSE.
+* DejaVu Sans font — Bitstream Vera / DejaVu license. See third_party fonts.
+* SnowLoader host — vendored loader used only to host the ASI plugin.
+
+No game files are modified except by the explicit installer, which keeps a
+backup, and by the uninstaller, which restores it.
