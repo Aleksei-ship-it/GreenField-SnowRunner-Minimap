@@ -14,7 +14,9 @@
 
 Офлайн-миникарта прямо в кадре SnowRunner. Вся карта уровня видна сразу, `+`/`-` приближают, а карта следует за грузовиком. Точные координаты и курс по движению. Только одиночная игра, без сети и без подмены системных DLL.
 
-![GreenField SnowRunner Minimap](assets/screenshots/dashboard-full.png)
+![GreenField SnowRunner Minimap — полная карта](assets/screenshots/dashboard-full.png)
+
+![GreenField SnowRunner Minimap — масштаб и грузовик](assets/screenshots/dashboard-zoom.png)
 
 ## RU — полное описание
 
@@ -56,7 +58,9 @@ Windows, DX11, одиночная игра. Мод только читает ф�
 
 An offline minimap drawn inside the SnowRunner frame. The full level map is visible by default; `+` / `-` zoom in and the map follows the truck. Exact coordinates and movement-based heading. Single-player only, no network calls, no DLL proxying.
 
-![GreenField SnowRunner Minimap](assets/screenshots/dashboard-full.png)
+![GreenField SnowRunner Minimap — полная карта](assets/screenshots/dashboard-full.png)
+
+![GreenField SnowRunner Minimap — масштаб и грузовик](assets/screenshots/dashboard-zoom.png)
 
 ## EN — full description
 
