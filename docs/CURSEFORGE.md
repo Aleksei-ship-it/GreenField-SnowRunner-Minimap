@@ -14,6 +14,12 @@ An offline in-game minimap for SnowRunner: full level view, exact truck coordina
 
 Офлайн-миникарта в кадре SnowRunner: весь уровень, координаты и курс грузовика. Масштаб `+`/`-`, показ `F9`. Только одиночная игра.
 
+## Скриншоты (для галереи)
+
+![Вся карта уровня](assets/screenshots/dashboard-full.png)
+
+![Приближение и маркер грузовика](assets/screenshots/dashboard-zoom.png)
+
 ## Теги
 
 `minimap`, `ui`, `informational`, `singleplayer`, `qol`, `russian`
