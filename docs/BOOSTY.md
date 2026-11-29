@@ -47,16 +47,15 @@ GreenField SnowRunner Minimap — аккуратная миникарта для
 
 ## Скриншоты в постах
 
-К каждому посту прикреплено по два изображения:
+В посте SnowRunner три изображения:
 
-- SnowRunner — как выглядит карта в игре: полная карта уровня и приближение с маркером грузовика.
-  - `https://images.boosty.to/image/fbe89a8b-e009-4eb7-90cc-148104fbee4b`
-  - `https://images.boosty.to/image/4ef75c35-8737-43bd-bd66-776fc7bcb6ea`
-- Stardew Valley — как выглядят моды: панель Ledger в игре.
-  - `https://images.boosty.to/image/34cb3bd4-159c-4fd8-95b2-b900731f224e`
-  - `https://images.boosty.to/image/566961a3-0491-4580-9523-25ecd17a459d`
+- `https://images.boosty.to/image/43859053-abb5-4b6f-a3fb-b49abf230147` — кадр игрового процесса с грузовиком и картой в углу кадра.
+- `https://images.boosty.to/image/fbe89a8b-e009-4eb7-90cc-148104fbee4b` — полная карта уровня и маркер грузовика.
+- `https://images.boosty.to/image/4ef75c35-8737-43bd-bd66-776fc7bcb6ea` — приближение, карта следует за грузовиком.
 
-Локальные оригиналы: `assets/screenshots/dashboard-*.png` в этом репозитории и `docs/publishing/assets/screenshots/in-game-ledger-*.png` в проекте Stardew.
+Первое изображение собрано на основе официального скриншота SnowRunner из Steam: сам кадр игры подлинный, оверлей карты добавлен для демонстрации расположения и читаемости. Пост GreenField Farm Suite (Stardew Valley) изображений не содержит — случайно прикреплённые скриншоты переписки удалены.
+
+Локальные оригиналы: `assets/screenshots/gameplay-with-map.png` и `assets/screenshots/dashboard-*.png` в этом репозитории.
 
 ## Верификация и выплаты
 
