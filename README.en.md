@@ -2,7 +2,7 @@
 
 **An offline in-game minimap for SnowRunner: the whole level, exact truck coordinates and heading — drawn inside the game frame.**
 
-Free, single-player only. Optional support: https://boosty.to/greenfield-farm-suite
+Free, single-player only. Optional support: https://boosty.to/jopababki03
 
 ## Features
 
