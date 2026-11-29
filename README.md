@@ -4,6 +4,12 @@
 
 Мод бесплатный, только для одиночной игры. Поддержка разработки — на Boosty: https://boosty.to/jopababki03
 
+### Как выглядит в игре
+
+![Вся карта уровня с HUD](assets/screenshots/dashboard-full.png)
+
+![Приближение и маркер грузовика](assets/screenshots/dashboard-zoom.png)
+
 ---
 
 ## RU
