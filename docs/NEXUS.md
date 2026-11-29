@@ -47,7 +47,7 @@ Windows, DX11, одиночная игра. Мод только читает ф�
 
 ### Поддержать
 
-Мод бесплатный. Поддержка разработки: https://boosty.to/greenfield-farm-suite  
+Мод бесплатный. Поддержка разработки: https://boosty.to/jopababki03  
 Уровни 150 / 500 / 1500 ₽ и разовые донаты. Ни один уровень не даёт доступ к файлам мода.
 
 ---
@@ -82,4 +82,4 @@ Uninstall with `tools/uninstall.bat` to restore the original files.
 
 ### Support
 
-Free mod. Optional support: https://boosty.to/greenfield-farm-suite — 150 / 500 / 1500 RUB per month plus one-time donations. No tier unlocks the mod files.
+Free mod. Optional support: https://boosty.to/jopababki03 — 150 / 500 / 1500 RUB per month plus one-time donations. No tier unlocks the mod files.
