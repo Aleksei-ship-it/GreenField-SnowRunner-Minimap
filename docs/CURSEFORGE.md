@@ -4,7 +4,7 @@
 **Project name:** GreenField SnowRunner Minimap  
 **Version:** 1.0.0  
 **Environment:** Client, single-player  
-**Archive:** тот же `SnowRunnerMiniMap-1.0.0.zip`, что и на Nexus.
+**Archive:** тот же `SnowRunnerMiniMap-1.0.0.zip`, что и в [GitHub Releases](https://github.com/Aleksei-ship-it/GreenField-SnowRunner-Minimap/releases/tag/v1.0.0).
 
 ## Короткое описание (EN)
 
@@ -24,6 +24,12 @@ An offline in-game minimap for SnowRunner: full level view, exact truck coordina
 - Mod loader: none / standalone ASI (не SMAPI, не BepInEx).
 - В описании обязательно дать ссылку на Boosty: https://boosty.to/jopababki03
 - Не включать Reward Program как обещание выплат в РФ: поинты — только бонус.
+
+## Статус публикации
+
+В каталоге CurseForge **нет игры SnowRunner** (проверено поиском `snow`, `mud`, `spintires`; есть только ATS/ETS2), поэтому создать проект «Create Project → SnowRunner» невозможно.
+
+Отправлен тикет в поддержку с просьбой добавить SnowRunner как поддерживаемую игру: **https://support.curseforge.com/support/tickets/408491**. Ответ поддержки ожидается в течение 48–72 часов. Если игра будет добавлена — используйте тексты выше и тот же архив. Публиковать мод под чужой игрой (ATS/ETS2) не рекомендуется.
 
 ## Важно
 
