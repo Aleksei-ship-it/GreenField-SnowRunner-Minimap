@@ -4,6 +4,12 @@
 
 Free, single-player only. Optional support: https://boosty.to/jopababki03
 
+## In-game screenshots
+
+![Full level map with HUD](assets/screenshots/dashboard-full.png)
+
+![Zoomed map and truck marker](assets/screenshots/dashboard-zoom.png)
+
 ## Features
 
 - The map is rendered through `IDXGISwapChain::Present` with ImGui — no separate topmost window.
