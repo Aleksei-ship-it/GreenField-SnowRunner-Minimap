@@ -22,7 +22,7 @@ An offline in-game minimap for SnowRunner: full level view, exact truck coordina
 
 - Game version: укажите актуальную версию SnowRunner.
 - Mod loader: none / standalone ASI (не SMAPI, не BepInEx).
-- В описании обязательно дать ссылку на Boosty: https://boosty.to/greenfield-farm-suite
+- В описании обязательно дать ссылку на Boosty: https://boosty.to/jopababki03
 - Не включать Reward Program как обещание выплат в РФ: поинты — только бонус.
 
 ## Важно
